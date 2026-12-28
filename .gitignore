@@ -1,0 +1,14 @@
+# Gecici ve sistem dosyalari
+Thumbs.db
+Desktop.ini
+*.tmp
+*.log
+*.user
+
+# Taslak / yapay zeka tasarim gorselleri
+tsk_*.png
+
+# IDE / derleme gecici klasorleri
+.vs/
+bin/
+obj/
